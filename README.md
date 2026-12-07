@@ -15,6 +15,8 @@ data and explore the methods of knowledge graph extraction.
 
 - [Finding 1, (To be updated)]
 
+![Example](figures/sample.jpg)
+
 ## Dataset
 
 The data comes from the
