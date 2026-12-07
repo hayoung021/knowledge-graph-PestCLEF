@@ -1,0 +1,27 @@
+# --- Project-specific ---
+# Dataset: CC BY-ND 4.0 + Kaggle competition rules, so not redistributed here
+data/*
+!data/README.md
+
+# Credentials (never commit these)
+kaggle.json
+.env
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
