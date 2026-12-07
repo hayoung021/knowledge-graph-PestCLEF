@@ -13,7 +13,8 @@ data and explore the methods of knowledge graph extraction.
 
 ## Key findings
 
-- [Finding 1, "The most frequent predicate is 'Located_in'."]
+- Finding 1: The most frequent predicate is 'Located_in'.
+
 ![Example](figures/predicate_frequency.jpg)
 
 
@@ -25,6 +26,7 @@ created by the LifeCLEF organizers. It is licensed under
 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/)
 
 - Example
+
 ![Example](figures/sample.jpg)
 
 **The data is not included in this repository.** To reproduce the analysis:
