@@ -13,9 +13,9 @@ data and explore the methods of knowledge graph extraction.
 
 ## Key findings
 
-- [Finding 1, (To be updated)]
+- [Finding 1, "The most frequent predicate is 'Located_in'."]
+![Example](figures/predicate_frequency.jpg)
 
-![Example](figures/sample.jpg)
 
 ## Dataset
 
@@ -23,6 +23,9 @@ The data comes from the
 [PestCLEF @ LifeCLEF 2026 competition on Kaggle](https://www.kaggle.com/competitions/pest-clef-2026/data),
 created by the LifeCLEF organizers. It is licensed under
 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/)
+
+- Example
+![Example](figures/sample.jpg)
 
 **The data is not included in this repository.** To reproduce the analysis:
 
