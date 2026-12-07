@@ -46,7 +46,6 @@ git clone https://github.com/hayoung021/knowledge-graph-PestCLEF.git
 cd knowledge-graph-PestCLEF
 python -m venv .venv
 source .venv/bin/activate        # on Windows: .venv\Scripts\activate
-pip install -r requirements.txt
 jupyter notebook notebooks/01_exploration.ipynb
 ```
 
