@@ -13,10 +13,21 @@ data and explore the methods of knowledge graph extraction.
 
 ## Key findings
 
-- Finding 1: The most frequent predicate is 'Located_in'.
+- Finding 1: The most frequent predicates are 'Located_in', 'Found_on', and 'Occurs_on'.
+  ![Example](figures/predicate_frequency.jpg)
 
-![Example](figures/predicate_frequency.jpg)
+- Finding 2: The most frequent subjects are 'Xylella', 'citrus', and 'hlb'. Subjects are not limited to the names of diseases.
+  ![Example](figures/subject_frequency.jpg)
 
+- Finding 3: Object frequency is strongly associated with predicate type.
+  The following figure illustrates the most frequently occurring objects for each predicate.
+  ![Example](figures/objects_by_predicate.jpg)
+  The objects associated with each predicate can be broadly grouped into the following semantic categories:
+  | Predicates | Object Category |
+  | --- | --- |
+  | Located_in | Region |
+  | Found_on | Plant |
+  | Occurs_on | Time |
 
 ## Dataset
 
@@ -26,8 +37,7 @@ created by the LifeCLEF organizers. It is licensed under
 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/)
 
 - Example
-
-![Example](figures/sample.jpg)
+  ![Example](figures/sample.jpg)
 
 **The data is not included in this repository.** To reproduce the analysis:
 
